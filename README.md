@@ -100,11 +100,10 @@ A productivity timer application inspired by the Pomodoro technique, helping use
 
 I'm open to connecting with fellow developers, learning from experienced professionals, collaborating on projects, and exploring frontend development opportunities.
 
-📩 **Email:** Add your professional email here.
+📩 **Email:** [ojofunmilayoelizabeth4@gmail.com](ojofunmilayoelizabeth4@gmail.com)
 
-💼 **LinkedIn:** Add your LinkedIn profile here.
+💼 **LinkedIn:** [Elizabeth Busayo](https://www.linkedin.com/in/elizabeth-busayo-3baa2b454/)
 
-🌐 **Portfolio:** Add your portfolio website here.
 
 ---
 
